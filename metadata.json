@@ -1,0 +1,6 @@
+{
+  "name": "Rubbleworks",
+  "description": "A 3D building destruction simulator featuring real-time structural collapse physics, 10 demolition weapons, 8 architectural missions, weapon upgrades, and multiple game modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
